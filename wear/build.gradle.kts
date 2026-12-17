@@ -25,9 +25,11 @@ android {
         minSdk = 30
         targetSdk = 35
         // 100000+ keeps wear version codes disjoint from the phone app's, as required
-        // when both bundles share one Play listing.
-        versionCode = 100001
-        versionName = "1.0"
+        // when both bundles share one Play listing. -PappVersionCode is the phone's code
+        // (CI derives it from the git tag, see .github/workflows/release.yml).
+        versionCode = 100000 +
+            providers.gradleProperty("appVersionCode").map(String::toInt).getOrElse(1)
+        versionName = providers.gradleProperty("appVersionName").getOrElse("1.0")
 
         ndk {
             // Wear OS hardware is ARM only; the x86/x86_64 slices exist purely for emulators.

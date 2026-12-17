@@ -24,8 +24,10 @@ android {
         targetSdk = 35
         // The wear module uses 100000+ so both bundles can live in one Play listing
         // (version codes must be unique across all artifacts of a package).
-        versionCode = 1
-        versionName = "1.0"
+        // CI release builds derive both from the git tag (-PappVersionCode/-PappVersionName,
+        // see .github/workflows/release.yml); local builds keep these defaults.
+        versionCode = providers.gradleProperty("appVersionCode").map(String::toInt).getOrElse(1)
+        versionName = providers.gradleProperty("appVersionName").getOrElse("1.0")
     }
 
     signingConfigs {

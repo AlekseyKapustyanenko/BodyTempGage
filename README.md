@@ -83,6 +83,36 @@ sideloading but not for Play. Both apps must share one key — the Wearable Data
 only pairs identically-signed packages. The wear module uses version codes 100000+ so
 both bundles can live in one Play listing.
 
+### GitHub Releases (CI)
+
+Pushing a version tag builds both release APKs with GitHub Actions
+([`.github/workflows/release.yml`](.github/workflows/release.yml)) and publishes them,
+with `SHA256SUMS`, as a GitHub Release:
+
+```
+git tag v1.2.3 && git push origin v1.2.3
+```
+
+The `:core` tests run first; a failure stops the release. The tag sets the version:
+`vX.Y.Z` (X ≤ 9, Y and Z ≤ 99) gives versionName `X.Y.Z` and versionCode
+`X*10000 + Y*100 + Z` (watch: `100000 +` that); a suffix such as `v1.3.0-beta1` makes a
+pre-release with the same versionCode. Locally the same is
+`-PappVersionName=1.2.3 -PappVersionCode=10203`; without them builds are `1.0` / 1.
+
+To sign releases with the upload key, add these repository secrets
+(*Settings → Secrets and variables → Actions*):
+
+| Secret              | Value                                              |
+|---------------------|----------------------------------------------------|
+| `KEYSTORE_BASE64`   | the keystore file, `base64 -w0 upload-keystore.jks` |
+| `KEYSTORE_PASSWORD` | `storePassword`                                    |
+| `KEY_ALIAS`         | `keyAlias`                                         |
+| `KEY_PASSWORD`      | `keyPassword`                                      |
+
+Without them the workflow still publishes, but signed with a debug key generated on the
+runner: such a release cannot be installed over a previous one (or over a build signed
+with any other key) without uninstalling first.
+
 The privacy policy served to users lives in [`docs/privacy-policy.md`](docs/privacy-policy.md)
 ([русская версия](docs/privacy-policy.ru.md)) — publish `docs/` with GitHub Pages so the
 in-app link and the Play listing can point at it.
