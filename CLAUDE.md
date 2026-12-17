@@ -13,6 +13,9 @@ unit-tested), Android glue in `:common-android`.
 - Unit tests: `gradle :core:test`.
 - `release` build types are debug-signed (so `adb install` works) with minify off; the
   `:wear` APK is ARM-only.
+- CI: pushing a `v*` tag runs `.github/workflows/release.yml` (tests, release APKs,
+  GitHub Release; version from the tag — see README). Never push a tag unasked: it
+  publishes a release.
 
 ## Deliver release builds after code changes
 
