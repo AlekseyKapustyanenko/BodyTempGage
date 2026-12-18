@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">BodyTempGage</string>
+    <string name="app_name">BodyTempGauge</string>
 
     <!-- Display modes -->
     <string name="mode_gauge">Gauge</string>
@@ -48,7 +48,7 @@
     <!-- First-run consent -->
     <string name="consent_title">Before you start</string>
     <string name="consent_about_text">Reads Xiaomi MMC-T201 thermometers over Bluetooth LE. Body temperature is estimated from the two on-device sensors.</string>
-    <string name="consent_privacy_text">All data stays on your devices. Full privacy policy:\nalekseykapustyanenko.github.io/BodyTempGage/privacy-policy.html</string>
+    <string name="consent_privacy_text">All data stays on your devices. Full privacy policy:\nalekseykapustyanenko.github.io/BodyTempGauge/privacy-policy.html</string>
     <string name="consent_about_check">I\'ve read the app info</string>
     <string name="consent_disclaimer_check">I agree with the disclaimer</string>
     <string name="consent_privacy_check">I agree with the privacy policy</string>

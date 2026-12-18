@@ -1,4 +1,4 @@
-# BodyTempGage — agent notes
+# BodyTempGauge — agent notes
 
 Kotlin/Android project. Two apps read a Xiaomi BLE body thermometer:
 `:app` (phone) and `:wear` (Wear OS). Shared pure logic lives in `:core` (JVM,

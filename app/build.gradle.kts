@@ -15,11 +15,11 @@ val keystoreProps: Properties? = rootProject.file("keystore.properties")
     ?.let { file -> Properties().apply { file.inputStream().use(::load) } }
 
 android {
-    namespace = "com.bodytempgage.app"
+    namespace = "com.bodytempgauge.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.bodytempgage"
+        applicationId = "com.bodytempgauge"
         minSdk = 26
         targetSdk = 35
         // The wear module uses 100000+ so both bundles can live in one Play listing

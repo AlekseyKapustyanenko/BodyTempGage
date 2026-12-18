@@ -1,4 +1,4 @@
-# BodyTempGage
+# BodyTempGauge
 
 Android app for the **Xiaomi Miaomiaoce MMC-T201-2** (and MMC-T201-1) wearable body
 thermometer. It listens to the thermometer's Bluetooth LE advertisements — no pairing or
@@ -48,7 +48,7 @@ other follows (last-write-wins). To spare the watch battery, background monitori
 **auto-disables** after a configurable number of minutes with no reading from the gauge
 (default 5 minutes, or *Off* to never auto-disable) — set it in the watch's Settings. The Wear app installs and runs standalone (declared
 `com.google.android.wearable.standalone`); it shares the phone's `applicationId`
-(`com.bodytempgage`) and signing key, which the Data Layer requires for pairing. Build it with
+(`com.bodytempgauge`) and signing key, which the Data Layer requires for pairing. Build it with
 `./gradlew :wear:assembleDebug` (APK at `wear/build/outputs/apk/debug/`).
 
 It also provides a **"Temperature" tile** (long-press the watch face → add tile) showing the

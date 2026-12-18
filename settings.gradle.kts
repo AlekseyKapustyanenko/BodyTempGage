@@ -20,7 +20,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BodyTempGage"
+rootProject.name = "BodyTempGauge"
 
 include(":core")
 // The :app, :common-android and :wear modules need the Android SDK and Google Maven

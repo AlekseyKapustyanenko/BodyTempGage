@@ -15,13 +15,13 @@ val keystoreProps: Properties? = rootProject.file("keystore.properties")
     ?.let { file -> Properties().apply { file.inputStream().use(::load) } }
 
 android {
-    namespace = "com.bodytempgage.wear"
+    namespace = "com.bodytempgauge.wear"
     compileSdk = 35
 
     defaultConfig {
         // Must match the phone app's applicationId: the Wearable Data Layer only pairs apps
         // that share a package name (and signing key).
-        applicationId = "com.bodytempgage"
+        applicationId = "com.bodytempgauge"
         minSdk = 30
         targetSdk = 35
         // 100000+ keeps wear version codes disjoint from the phone app's, as required

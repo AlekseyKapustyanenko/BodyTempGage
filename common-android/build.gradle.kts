@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.bodytempgage.common"
+    namespace = "com.bodytempgauge.common"
     compileSdk = 35
 
     defaultConfig {

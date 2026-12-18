@@ -1,8 +1,8 @@
-# BodyTempGage — Privacy Policy
+# BodyTempGauge — Privacy Policy
 
 *Effective date: July 20, 2026 · [Русская версия](privacy-policy.ru.html)*
 
-BodyTempGage (the phone and Wear OS apps, together "the App") reads temperature
+BodyTempGauge (the phone and Wear OS apps, together "the App") reads temperature
 broadcasts from Xiaomi Miaomiaoce MMC-T201 Bluetooth LE thermometers and shows them on
 your device.
 
@@ -48,7 +48,7 @@ The App does not collect personal data from anyone, including children.
 
 ## Not a medical device
 
-BodyTempGage is not a medical device. The displayed body temperature is an estimate and
+BodyTempGauge is not a medical device. The displayed body temperature is an estimate and
 must not be used for diagnosis or treatment decisions.
 
 ## Changes to this policy
